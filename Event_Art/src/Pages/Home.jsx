@@ -1,10 +1,12 @@
-import Signup from "../componets/Signup";
-import Login from "../componets/Login";
+import Signup from "../components/Signup.jsx";
+import Login from "../components/Login.jsx";
 
 
 export default function Homepage (){
-    return (
-        <Signup/>,
-        <Login/>
+    return ( 
+        <section>
+          <Signup/>
+          <Login/>
+        </section>
     )
 }

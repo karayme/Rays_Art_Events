@@ -1,6 +1,7 @@
 export default function Signup(){
     return(
         <section>
+            <h2>SignUp</h2>
             <form action="post">
                 <fieldset>
                    <label htmlFor="name">Full Name:</label>
@@ -11,6 +12,12 @@ export default function Signup(){
 
                    <label htmlFor="email">Email:</label>
                    <input type="Email" required id="email" placeholder="Enter your Email"/>
+
+                   <label htmlFor="role">Select your role:</label>
+                   <select name="role" id="role">
+                    <option value="Artist">Artist</option>
+                    <option value="Artist Lovers">Artist lover</option>
+                   </select>
 
                    <label htmlFor="password">Password</label>
                    <input type="password" required id="password" placeholder="create password" />

@@ -1,12 +1,13 @@
 export default function Login(){
     return(
       <section>
+        <h2>Login</h2>
         <fieldset>
             <label htmlFor="userName">Username:</label>
-            <input type="text" required id="userName" placeholder="create username" />
+            <input type="text" required id="userName" placeholder="Enter username" />
 
             <label htmlFor="password">Password</label>
-            <input type="password" required id="password" placeholder="create password" />
+            <input type="password" required id="password" placeholder="Enter password" />
 
             
             <button type="submit">Log In</button>
