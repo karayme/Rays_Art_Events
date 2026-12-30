@@ -11,6 +11,7 @@ export default function Header(){
                     <NavLink to ="/">Home</NavLink>
                     <NavLink to="/About">About </NavLink>
                     <NavLink to="/Products">Products</NavLink>
+                    <NavLink to="/Events">Events</NavLink>
                     <NavLink to="/Tickets">Tickets</NavLink>
                     <NavLink to="/Feedback">Feedback</NavLink>
                 </ul>

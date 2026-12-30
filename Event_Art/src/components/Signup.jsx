@@ -15,8 +15,8 @@ export default function Signup(){
 
                    <label htmlFor="role">Select your role:</label>
                    <select name="role" id="role">
-                    <option value="Artist">Artist</option>
-                    <option value="Artist Lovers">Artist lover</option>
+                    <option value="Artist">Organiser</option>
+                    <option value="Artist Lovers">Attendee</option>
                    </select>
 
                    <label htmlFor="password">Password</label>
