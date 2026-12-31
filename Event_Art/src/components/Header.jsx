@@ -1,21 +1,21 @@
-
+import React from "react";
 
 import { NavLink } from "react-router";
 
 export default function Header(){
     return(
-        <header>
-            <h1>Rays Art Exhibition</h1>
-            <nav>
-                <ul>
-                    <NavLink to ="/">Home</NavLink>
-                    <NavLink to="/About">About </NavLink>
-                    <NavLink to="/Products">Products</NavLink>
-                    <NavLink to="/Events">Events</NavLink>
-                    <NavLink to="/Tickets">Tickets</NavLink>
-                    <NavLink to="/Feedback">Feedback</NavLink>
-                </ul>
-            </nav>
-        </header>
+        <div className="m-5 p-5 border-b-2 flex justify-between">
+            <h1 className="text-center text-2xl">Rays Art Exhibition</h1>
+            
+            <ul className="flex">
+                <NavLink to ="/" className="m-4">Home</NavLink>
+                <NavLink to="/About" className="m-4">About </NavLink>
+                <NavLink to="/Products" className="m-4">Products</NavLink>
+                <NavLink to="/Events" className="m-4">Events</NavLink>
+                <NavLink to="/Tickets" className="m-4">Tickets</NavLink>
+                <NavLink to="/Feedback" className="m-4">Feedback</NavLink>
+            </ul>
+            
+        </div>
     )
 }

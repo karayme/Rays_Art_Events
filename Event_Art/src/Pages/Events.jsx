@@ -1,6 +1,6 @@
 const Events = () => {
     return(
-        <section>
+        <section className="h-screen p-5 m-5">
             <h1>Ticketing</h1>
             <p>Create Events and Ticketing</p>
             <form>

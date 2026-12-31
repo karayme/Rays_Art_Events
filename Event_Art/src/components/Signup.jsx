@@ -5,13 +5,13 @@ export default function Signup(){
             <form action="post">
                 <fieldset>
                    <label htmlFor="name">Full Name:</label>
-                   <input type="text" required id="name" placeholder="Enter your full name" />
+                   <input type="text" required id="name" placeholder="Enter your full name " autoComplete="on" />
 
                    <label htmlFor="userName">Username:</label>
-                   <input type="text" required id="userName" placeholder="create username" />
+                   <input type="text" required id="userName" placeholder="create username" autoComplete="on" />
 
                    <label htmlFor="email">Email:</label>
-                   <input type="Email" required id="email" placeholder="Enter your Email"/>
+                   <input type="Email" required id="email" placeholder="Enter your Email" autoComplete="on" />
 
                    <label htmlFor="role">Select your role:</label>
                    <select name="role" id="role">
@@ -23,7 +23,7 @@ export default function Signup(){
                    <input type="password" required id="password" placeholder="create password" />
 
                    <label htmlFor="confirmPassword">Confirm Password</label>
-                   <input type="password" required id="cofirmPassword" placeholder="Confirm password" />
+                   <input type="password" required id="confirmPassword" placeholder="Confirm password" />
 
                    <button type="submit">Sign Up</button>
                 </fieldset>

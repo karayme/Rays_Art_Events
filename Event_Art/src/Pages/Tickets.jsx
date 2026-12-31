@@ -1,6 +1,6 @@
 const Tickets = () => {
     return(
-        <section>
+        <section className="h-screen p-5 m-5">
             <h2>Tickets</h2>
             <p>Book your tickets here</p>
             <form action="post">
