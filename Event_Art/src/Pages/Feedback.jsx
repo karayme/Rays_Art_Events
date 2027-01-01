@@ -1,8 +1,8 @@
 export default function Feedback () {
     return (
         <section className="h-screen p-5 m-5">
-            <h2>Feedback</h2>
-            <p>Please leave your feedback here below.Thank you!</p>
+            <h2 className="text-center text-2xl font-bold mb-5">Feedback</h2>
+            <p className="text-center">Please leave your feedback here below.Thank you!</p>
             <form action="post">
                 <fieldset>
                     <legend>Feedback</legend>
@@ -18,7 +18,7 @@ export default function Feedback () {
 
                     
 
-                    <button type="submit">Submit</button>
+                    <button type="submit" className="bg-fuchsia-700 py-3 px-5 inline-block rounded-full hover:bg-fuchsia-500 transition-colors">Submit</button>
                 </fieldset>
             </form>
         </section>

@@ -3,6 +3,8 @@ import './App.css'
 import Header from "./components/Header.jsx"
 import Footer from "./components/Footer.jsx"
 import Hero from "./components/Hero.jsx"
+import Login from "./components/Login.jsx"
+import Signup from './components/Signup.jsx'
 import About from "./Pages/About.jsx"
 import Products from "./Pages/Products.jsx"
 import Events from './Pages/Events.jsx'
@@ -21,6 +23,8 @@ function App() {
     <Header/>
     <Routes>
      <Route path="/" element = {<Hero />}/>
+     <Route path="/Login" element = {<Login />}/>
+     <Route path="/Signup" element = {<Signup />}/>
      <Route path="/About" element = {<About />}/>
      <Route path="/Products" element = {<Products />}/>
      <Route path="/Events" element = {<Events />}/>

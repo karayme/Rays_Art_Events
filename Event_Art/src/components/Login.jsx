@@ -10,7 +10,7 @@ export default function Login(){
             <input type="password" required id="password" placeholder="Enter password" />
 
             
-            <button type="submit">Log In</button>
+            <button type="submit" className="bg-fuchsia-700 py-3 px-5 inline-block rounded-full hover:bg-fuchsia-500 transition-colors">Log In</button>
         </fieldset>
       </section>  
     )

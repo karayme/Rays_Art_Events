@@ -1,8 +1,8 @@
 const Tickets = () => {
     return(
         <section className="h-screen p-5 m-5">
-            <h2>Tickets</h2>
-            <p>Book your tickets here</p>
+            <h2 className="text-center text-2xl font-bold mb-5">Tickets</h2>
+            <p className="text-center">Book your tickets here</p>
             <form action="post">
                 <fieldset>
                     <legend>Booking</legend>
@@ -20,7 +20,7 @@ const Tickets = () => {
                     <input type="number" name="ticketsNumber" id="ticketsNumber" required placeholder="Enter number of Tickects"/>
 
                     
-                    <button type="submit">Book Event</button>
+                    <button type="submit" className="bg-fuchsia-700 py-3 px-5 inline-block rounded-full hover:bg-fuchsia-500 transition-colors">Book Event</button>
                 </fieldset>
             </form>
         </section>

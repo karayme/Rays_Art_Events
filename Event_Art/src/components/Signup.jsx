@@ -25,7 +25,7 @@ export default function Signup(){
                    <label htmlFor="confirmPassword">Confirm Password</label>
                    <input type="password" required id="confirmPassword" placeholder="Confirm password" />
 
-                   <button type="submit">Sign Up</button>
+                   <button type="submit" className="bg-fuchsia-700 py-3 px-5 inline-block rounded-full hover:bg-fuchsia-500 transition-colors">Sign Up</button>
                 </fieldset>
             </form>
         </section>

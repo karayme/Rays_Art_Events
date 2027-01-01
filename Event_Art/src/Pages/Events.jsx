@@ -1,8 +1,8 @@
 const Events = () => {
     return(
         <section className="h-screen p-5 m-5">
-            <h1>Ticketing</h1>
-            <p>Create Events and Ticketing</p>
+            <h2 className="text-center text-2xl font-bold mb-5">Events</h2>
+            <p className="text-center">Create Events and Ticketing</p>
             <form>
                 <fieldset>
                     <legend>Events</legend>
@@ -22,7 +22,7 @@ const Events = () => {
                     <label htmlFor="date">Enter events date</label>
                     <input type="date" name="date" id="date" required placeholder="Events date"/>
 
-                    <button type="submit">Create Event</button>
+                    <button type="submit" className="bg-fuchsia-700 py-3 px-5 inline-block rounded-full hover:bg-fuchsia-500 transition-colors">Create Event</button>
                 </fieldset>
             </form>
 
