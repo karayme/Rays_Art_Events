@@ -8,8 +8,8 @@ export default function Header(){
             <h1 className="text-center text-4xl font-bold ml-4 sm:me-auto">Rays Art Exhibition</h1>
             
             <ul className="flex uppercase tracking-wider gap-x-4 gap-y-1 text-sm ">
-                <NavLink to ="/" className="m-4 hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">Home</NavLink>
-                <NavLink to="/About"className="m-4 hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">About </NavLink>
+                <NavLink to="/Home"  className="m-4 hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">Home</NavLink>
+                <NavLink to="/About" className="m-4 hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">About </NavLink>
                 <NavLink to="/Products" className="m-4 hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">Products</NavLink>
                 <NavLink to="/Events" className="m-4 hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">Events</NavLink>
                 <NavLink to="/Tickets" className="m-4 hover:bg-fuchsia-700 transition-colors p-1 rounded-sm">Tickets</NavLink>

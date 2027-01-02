@@ -1,28 +1,35 @@
-import Login from "../components/Login.jsx"
-import Signup from "../components/Signup.jsx"
+import { Link } from "react-router"
 
-import { NavLink } from "react-router";
+const LoginPage = () => {
+  return (
+    <section className="h-screen p-5 m-5">
 
-const LoginPage = () =>{
-    return(
-        <section className="h-screen p-5 m-5">
-            <div>
-             <h1 className="text-center text-2xl"> Rays Art Exhibition </h1>
-             <nav>
-                <ul>
-                    <NavLink to ="/Login" className="m-4">Login</NavLink>
-                    <NavLink to ="/Signup" className="m-4">Signup</NavLink>
-                </ul>
-             </nav>
-            </div>
-            <div>
-               <button type="submit" className="bg-fuchsia-700 py-3 px-5 inline-block rounded-full hover:bg-fuchsia-500 transition-colors">Login</button>
-             <button type="submit" className="bg-fuchsia-700 py-3 px-5 inline-block rounded-full hover:bg-fuchsia-500 transition-colors"> Signup</button> 
-            </div>
-           
+      <div>
+        <h1 className="text-center text-2xl">
+          Rays Art Exhibition
+        </h1>
+      </div>
 
-        </section>
-    )
+      <div className="flex justify-center gap-5 mt-10">
+
+        <Link
+          to="/Login"
+          className="bg-fuchsia-700 py-3 px-5 rounded-full hover:bg-fuchsia-500 transition-colors"
+        >
+          Login
+        </Link>
+
+        <Link
+          to="/Signup"
+          className="bg-fuchsia-700 py-3 px-5 rounded-full hover:bg-fuchsia-500 transition-colors"
+        >
+          Signup
+        </Link>
+
+      </div>
+
+    </section>
+  )
 }
 
 export default LoginPage

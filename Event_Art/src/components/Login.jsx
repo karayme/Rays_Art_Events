@@ -1,17 +1,54 @@
-export default function Login(){
-    return(
-      <section>
-        <h2>Login</h2>
+import { useNavigate, Link } from "react-router"
+
+export default function Login() {
+
+  const navigate = useNavigate()
+
+  const handleLogin = (e) => {
+    e.preventDefault()
+
+    navigate("/Home")
+  }
+
+  return (
+    <section>
+
+      <h2>Login</h2>
+
+      <form onSubmit={handleLogin}>
+
         <fieldset>
-            <label htmlFor="userName">Username:</label>
-            <input type="text" required id="userName" placeholder="Enter username" autoComplete="on" />
 
-            <label htmlFor="password">Password</label>
-            <input type="password" required id="password" placeholder="Enter password" />
+          <label htmlFor="userName">Username:</label>
 
-            
-            <button type="submit" className="bg-fuchsia-700 py-3 px-5 inline-block rounded-full hover:bg-fuchsia-500 transition-colors">Log In</button>
+          <input
+            type="text"
+            required
+            id="userName"
+            placeholder="Enter username"
+          />
+
+          <label htmlFor="password">Password:</label>
+
+          <input
+            type="password"
+            required
+            id="password"
+            placeholder="Enter password"
+          />
+
+          <button type="submit">
+            Log In
+          </button>
+
         </fieldset>
-      </section>  
-    )
+
+      </form>
+
+      <p>
+        Don't have an account? <Link to="/Signup">Sign up</Link>
+      </p>
+
+    </section>
+  )
 }
